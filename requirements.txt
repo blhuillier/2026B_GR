@@ -1,3 +1,6 @@
-einsteinpy
+einsteinpy==0.5.0
 sympy
+numpy
+scipy
+matplotlib
 jupyterlab

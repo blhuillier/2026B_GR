@@ -53,7 +53,13 @@ exercises for you to complete.
 | Notebook | Chapter | Topic | |
 |----------|---------|-------|-|
 | `ch04_index_gymnastics.ipynb` | 4 | Raising and lowering indices; symmetric and antisymmetric parts | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/blhuillier/2026B_GR/blob/main/ch04_index_gymnastics.ipynb) |
-| `ch12_christoffel_riemann.ipynb` | 10, 12 | Christoffel symbols and the Riemann tensor with `einsteinpy` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/blhuillier/2026B_GR/blob/main/ch12_christoffel_riemann.ipynb) |
+| `ch11_geodesics.ipynb` | 11 | Geodesic equations from the Lagrangian; numerical geodesics and conserved quantities | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/blhuillier/2026B_GR/blob/main/ch11_geodesics.ipynb) |
+| `ch12_christoffel_riemann.ipynb` | 10, 12 | Christoffel symbols and the Riemann tensor with `einsteinpy`, then your own; geodesic deviation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/blhuillier/2026B_GR/blob/main/ch12_christoffel_riemann.ipynb) |
+| `ch14_schwarzschild_from_efe.ipynb` | 14, 16 | Solving the vacuum field equations for the Schwarzschild metric; Kretschmann scalar | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/blhuillier/2026B_GR/blob/main/ch14_schwarzschild_from_efe.ipynb) |
+| `ch15_weak_field.ipynb` | 15 | Newtonian limit and Poisson's equation; why the spatial metric is needed | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/blhuillier/2026B_GR/blob/main/ch15_weak_field.ipynb) |
+| `ch16_schwarzschild_orbits.ipynb` | 16 | Effective potential, ISCO, periapsis precession, bending of light; Kerr frame dragging (optional) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/blhuillier/2026B_GR/blob/main/ch16_schwarzschild_orbits.ipynb) |
+| `ch17_cosmology.ipynb` | 17 | Friedmann equations from the metric; age, expansion history and distances in ΛCDM | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/blhuillier/2026B_GR/blob/main/ch17_cosmology.ipynb) |
+| `ch18_gravitational_waves.ipynb` | 18 | Curvature of a plane wave, a ring of test masses, the chirp of a binary | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/blhuillier/2026B_GR/blob/main/ch18_gravitational_waves.ipynb) |
 
 ## Running the notebooks
 
